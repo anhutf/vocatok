@@ -1,0 +1,8 @@
+{
+  "name": "voca_tok_page",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

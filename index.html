@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Learn English vocabulary through a swipeable feed, spaced repetition reviews, pronunciation, and practical study modes." />
+    <link rel="icon" href="images/icon/favicon.png" />
+    <link rel="apple-touch-icon" href="images/icon/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <title>VocaTok - Learn English Vocabulary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Playfair+Display:ital,wght@0,700;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/clearwave.css" />
+  </head>
+  <body class="page-home">
+    
+    <div
+      class="mobile-menu"
+      id="mobileMenu"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Navigation"
+    >
+      <a href="#screens">App</a><a href="#features">Features</a><a href="#pricing">Subscription</a><a href="#testimonials">Reviews</a><a href="about/">About</a><a href="privacy-policy/">Privacy Policy</a><a href="terms-of-use/">Terms of Use</a>
+      <a href="#" class="mobile-cta btn-primary">Download</a>
+    </div>
+
+    <nav
+      class="nav"
+      id="mainNav"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="nav-inner">
+        <a href="./" class="nav-logo">Voca<span>Tok</span></a>
+        <ul class="nav-links" role="list">
+          <li><a href="#screens">App</a></li><li><a href="#features">Features</a></li><li><a href="#pricing">Subscription</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="about/">About</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="#" class="btn-primary">Download</a>
+        </div>
+        <button
+          class="nav-hamburger"
+          id="hamburger"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  
+    
+      <main>
+        <section class="hero">
+          <div class="container">
+            <div class="hero-inner">
+              <div class="hero-content">
+                <h1 class="hero-title reveal reveal-delay-1">
+                  VocaTok,<br /><em>Learn vocabulary the TikTok way</em>
+                </h1>
+                <p class="hero-sub reveal reveal-delay-2">
+                  Learn English vocabulary through a swipeable feed, spaced repetition reviews, real dictionary definitions, and natural pronunciation. Build lasting vocabulary with a learning experience designed for daily practice.
+                </p>
+                <div class="hero-actions reveal reveal-delay-3">
+                  <a href="#" class="btn-primary-lg">
+                    Download
+                    <img
+                      src="images/icon/app-store.png"
+                      alt="Download on the App Store"
+                      style="height: 20px; display: block"
+                    />
+                  </a>
+                  <a href="#" class="btn-primary-lg">
+                    Get it on
+                    <img
+                      src="images/icon/google-play.png"
+                      alt="Get it on Google Play"
+                      style="height: 20px; display: block"
+                    />
+                  </a>
+                </div>
+                
+              </div>
+              <div class="hero-visual reveal reveal-delay-2">
+                <div class="hero-dashboard">
+                  <img
+                    class="dashboard-body"
+                    src="images/icon/vocatok-logo.png"
+                    alt="VocaTok logo preview"
+                    style="width: 100%; height: 100%; object-fit: cover; display: block"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="hero-float-badge">
+                  <div class="float-badge-icon">✦</div>
+                  <div class="float-badge-text">
+                    <strong>Longman Dictionary</strong>
+                    <span>Definitions, IPA, example audio, and examples</span>
+                  </div>
+                </div>
+                <div class="hero-float-badge-2">
+                  <div class="float-badge-2-val">SRS</div>
+                  <div class="float-badge-2-label">Smart spaced repetition</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="ticker-section">
+          <div class="ticker-label">Built for every vocabulary goal</div>
+          <div class="ticker-track-wrap">
+            <div class="ticker-track">
+              <div class="ticker-item">Daily Conversation</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">Travel English</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">Business English</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">TOEIC Preparation</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">IELTS Academic</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">English for Work</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">Speaking Practice</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">Academic English</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">Daily Conversation</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">Travel English</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">Business English</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">TOEIC Preparation</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">IELTS Academic</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">English for Work</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">Speaking Practice</div>
+              <div class="ticker-dot"></div>
+              <div class="ticker-item">Academic English</div>
+              <div class="ticker-dot"></div>
+            </div>
+          </div>
+        </div>
+
+        <section class="carousel-section" id="screens">
+          <div class="container">
+            <div class="carousel-header">
+              <div class="section-label reveal">Mobile App</div>
+              <h2 class="section-title reveal reveal-delay-1">
+                Built for daily vocabulary practice,<br /><em>wherever you are</em>
+              </h2>
+              <p class="section-sub reveal reveal-delay-2">
+                Swipe through vocabulary cards, track your progress, and review at the right time with spaced repetition. Learning English has never felt this simple.
+              </p>
+            </div>
+          </div>
+          <div class="carousel-zoom">
+            <button class="zoom-btn" id="zoomOut" aria-label="Zoom out">−</button>
+            <div class="zoom-pips" id="zoomPips"></div>
+            <button class="zoom-btn" id="zoomIn" aria-label="Zoom in">+</button>
+          </div>
+
+          <div class="carousel-stage" id="carouselStage">
+            <div class="carousel-track" id="carouselTrack">
+              
+          <div class="phone-card" data-pos="left2" data-index="0">
+            <div class="phone-shell">
+              <div class="phone-screen">
+                <img
+                  src="images/screen-01.png"
+                  alt="VocaTok app screen 1"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="phone-card" data-pos="left1" data-index="1">
+            <div class="phone-shell">
+              <div class="phone-screen">
+                <img
+                  src="images/screen-02.png"
+                  alt="VocaTok app screen 2"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="phone-card" data-pos="center" data-index="2">
+            <div class="phone-shell">
+              <div class="phone-screen">
+                <img
+                  src="images/screen-03.png"
+                  alt="VocaTok app screen 3"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="phone-card" data-pos="right1" data-index="3">
+            <div class="phone-shell">
+              <div class="phone-screen">
+                <img
+                  src="images/screen-04.png"
+                  alt="VocaTok app screen 4"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="phone-card" data-pos="right2" data-index="4">
+            <div class="phone-shell">
+              <div class="phone-screen">
+                <img
+                  src="images/screen-05.png"
+                  alt="VocaTok app screen 5"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="phone-card" data-pos="right2" data-index="5">
+            <div class="phone-shell">
+              <div class="phone-screen">
+                <img
+                  src="images/screen-06.png"
+                  alt="VocaTok app screen 6"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="phone-card" data-pos="right2" data-index="6">
+            <div class="phone-shell">
+              <div class="phone-screen">
+                <img
+                  src="images/screen-07.png"
+                  alt="VocaTok app screen 7"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="phone-card" data-pos="right2" data-index="7">
+            <div class="phone-shell">
+              <div class="phone-screen">
+                <img
+                  src="images/screen-08.png"
+                  alt="VocaTok app screen 8"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="phone-card" data-pos="right2" data-index="8">
+            <div class="phone-shell">
+              <div class="phone-screen">
+                <img
+                  src="images/screen-09.png"
+                  alt="VocaTok app screen 9"
+                  style="width: 100%; height: 100%; object-fit: cover; display: block"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+            </div>
+          </div>
+
+          <div style="display: flex; align-items: center; justify-content: center; gap: 24px; width: 100%; margin-top: 48px;">
+            <button class="carousel-btn" id="carouselPrev" aria-label="Previous screen">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <div class="carousel-dots" id="carouselDots"></div>
+            <button class="carousel-btn" id="carouselNext" aria-label="Next screen">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </section>
+
+        <section class="features-section" id="features">
+          <div class="container">
+            <div class="features-header">
+              <div class="section-label reveal">Features</div>
+              <h2 class="section-title reveal reveal-delay-1">
+                Everything you need to <em>remember vocabulary</em>
+              </h2>
+              <p class="section-sub reveal reveal-delay-2">
+                VocaTok combines real app flows for discovery, review, and practice so you can keep useful vocabulary close and come back without friction.
+              </p>
+            </div>
+            
+    <div class="feature-row">
+      <div class="feature-content reveal">
+        <div class="feature-number">01 — Feed and review flow</div>
+        <h3 class="feature-title">Learn from a word feed that keeps review close</h3>
+        <p class="feature-desc">
+          Swipe into new words, open pronunciation fast, and move straight into review without losing momentum. The flow is built to make each word easy to understand and easy to revisit.
+        </p>
+        <div class="feature-checklist">
+          <div class="feature-check"><div class="check-icon">✓</div><span>Swipe between discovery and review screens</span></div><div class="feature-check"><div class="check-icon">✓</div><span>Audio, examples, and quick meaning support</span></div><div class="feature-check"><div class="check-icon">✓</div><span>Reveal-and-rate review that feels light enough to repeat</span></div>
+        </div>
+      </div>
+      
+    <div class="feature-visual reveal reveal-delay-1">
+      <div class="feature-shot-layout">
+        
+    <div class="feature-shot feature-shot-secondary feature-shot-secondary-left">
+      <img
+        class="feature-shot-image"
+        src="images/screen-02.png"
+        alt="Learn from a word feed that keeps review close supporting screen 1"
+        loading="lazy"
+      />
+    </div>
+        
+    <div class="feature-shot feature-shot-primary">
+      <img
+        class="feature-shot-image"
+        src="images/screen-01.png"
+        alt="Learn from a word feed that keeps review close main screen"
+        loading="lazy"
+      />
+    </div>
+        
+    <div class="feature-shot feature-shot-secondary feature-shot-secondary-right">
+      <img
+        class="feature-shot-image"
+        src="images/screen-10.png"
+        alt="Learn from a word feed that keeps review close supporting screen 2"
+        loading="lazy"
+      />
+    </div>
+      </div>
+    </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-content reveal">
+        <div class="feature-number">02 — Build your own vocabulary system</div>
+        <h3 class="feature-title">Add words, shape packs, and study what matters</h3>
+        <p class="feature-desc">
+          Build your own study base instead of relying on a fixed course. Add words, sort them into collections and tags, and turn them into practice flows that match what you actually want to learn.
+        </p>
+        <div class="feature-checklist">
+          <div class="feature-check"><div class="check-icon">✓</div><span>Add words manually or start from a clean draft</span></div><div class="feature-check"><div class="check-icon">✓</div><span>Organize vocabulary by collection, tag, or pack</span></div><div class="feature-check"><div class="check-icon">✓</div><span>Choose practice setups around the words you want to keep</span></div>
+        </div>
+      </div>
+      
+    <div class="feature-visual reveal reveal-delay-1">
+      <div class="feature-shot-layout">
+        
+    <div class="feature-shot feature-shot-secondary feature-shot-secondary-left">
+      <img
+        class="feature-shot-image"
+        src="images/screen-06.png"
+        alt="Add words, shape packs, and study what matters supporting screen 1"
+        loading="lazy"
+      />
+    </div>
+        
+    <div class="feature-shot feature-shot-primary">
+      <img
+        class="feature-shot-image"
+        src="images/screen-20.png"
+        alt="Add words, shape packs, and study what matters main screen"
+        loading="lazy"
+      />
+    </div>
+        
+    <div class="feature-shot feature-shot-secondary feature-shot-secondary-right">
+      <img
+        class="feature-shot-image"
+        src="images/screen-11.png"
+        alt="Add words, shape packs, and study what matters supporting screen 2"
+        loading="lazy"
+      />
+    </div>
+      </div>
+    </div>
+    </div>
+    <div class="feature-row">
+      <div class="feature-content reveal">
+        <div class="feature-number">03 — Track progress and stay consistent</div>
+        <h3 class="feature-title">See saved words, streaks, and progress at a glance</h3>
+        <p class="feature-desc">
+          Keep motivation visible with progress screens that show what you have saved, what you have covered, and where your momentum is growing. The app makes progress feel concrete instead of hidden.
+        </p>
+        <div class="feature-checklist">
+          <div class="feature-check"><div class="check-icon">✓</div><span>Save important words for easy return later</span></div><div class="feature-check"><div class="check-icon">✓</div><span>Track streaks, review history, and study time</span></div><div class="feature-check"><div class="check-icon">✓</div><span>See pack and tag progress so weak spots stand out</span></div>
+        </div>
+      </div>
+      
+    <div class="feature-visual reveal reveal-delay-1">
+      <div class="feature-shot-layout">
+        
+    <div class="feature-shot feature-shot-secondary feature-shot-secondary-left">
+      <img
+        class="feature-shot-image"
+        src="images/screen-04.png"
+        alt="See saved words, streaks, and progress at a glance supporting screen 1"
+        loading="lazy"
+      />
+    </div>
+        
+    <div class="feature-shot feature-shot-primary">
+      <img
+        class="feature-shot-image"
+        src="images/screen-05.png"
+        alt="See saved words, streaks, and progress at a glance main screen"
+        loading="lazy"
+      />
+    </div>
+        
+    <div class="feature-shot feature-shot-secondary feature-shot-secondary-right">
+      <img
+        class="feature-shot-image"
+        src="images/screen-07.png"
+        alt="See saved words, streaks, and progress at a glance supporting screen 2"
+        loading="lazy"
+      />
+    </div>
+      </div>
+    </div>
+    </div>
+          </div>
+        </section>
+
+        <section class="pricing-section" id="pricing">
+          <div class="container">
+            <div class="pricing-header">
+              <div class="section-label reveal">Subscription</div>
+              <h2 class="section-title reveal reveal-delay-1">
+                Choose the plan that <em>fits you</em>
+              </h2>
+              <p class="section-sub reveal reveal-delay-2">
+                Start free, then upgrade if you want more room to learn without ads and unlock premium study tools.
+              </p>
+            </div>
+            <div class="pricing-grid">
+              <div class="pricing-card reveal">
+                <div class="pricing-tier">Free</div>
+                <div class="pricing-price">
+                  <span class="price-currency">$</span>
+                  <span class="price-amount">0</span>
+                </div>
+                <p class="pricing-desc">A simple way to get started every day.</p>
+                <div class="pricing-divider"></div>
+                <div class="pricing-features">
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Swipeable daily learning</span></div>
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Core dictionary and pronunciation support</span></div>
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Review and practice basics</span></div>
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Some premium limits apply</span></div>
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Ads are included</span></div>
+                </div>
+              </div>
+              <div class="pricing-card featured reveal reveal-delay-1">
+                <div class="pricing-badge">Most Popular</div>
+                <div class="pricing-tier">Yearly</div>
+                <div class="pricing-price">
+                  <span class="price-currency">$</span>
+                  <span class="price-amount">7.99</span>
+                  <span class="price-period">&nbsp;/ year</span>
+                </div>
+                <p class="pricing-desc">Unlock the full VocaTok experience.</p>
+                <div class="pricing-divider"></div>
+                <div class="pricing-features">
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Ad-free experience</span></div>
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Unlimited AI-powered features</span></div>
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Add vocabulary packs without limits</span></div>
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Future premium updates</span></div>
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>All premium study tools unlocked</span></div>
+                </div>
+              </div>
+              <div class="pricing-card reveal reveal-delay-2">
+                <div class="pricing-tier">Lifetime</div>
+                <div class="pricing-price">
+                  <span class="price-currency">$</span>
+                  <span class="price-amount">24.99</span>
+                  <span class="price-period">&nbsp;/ pay once</span>
+                </div>
+                <p class="pricing-desc">One payment, long-term access.</p>
+                <div class="pricing-divider"></div>
+                <div class="pricing-features">
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Everything in Premium</span></div>
+                  <div class="pricing-feature"><div class="pricing-check">✓</div><span>Lifetime access</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="testimonials-header">
+          <div class="section-label reveal">Learner Reviews</div>
+          <h2 class="section-title reveal reveal-delay-1">
+            Loved by <em>English learners</em>
+          </h2>
+          <p class="section-sub reveal reveal-delay-2">
+            Real feedback from learners building their vocabulary with VocaTok.
+          </p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card tall reveal">
+            <div class="testimonial-stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+            <p class="testimonial-quote">
+              I built VocaTok as a simpler way to learn and remember English
+              vocabulary. As someone who wanted a more enjoyable daily learning
+              flow, I hope this app can help more learners study consistently,
+              review at the right time, and feel more confident with English.
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">VT</div>
+              <div>
+                <div class="author-name">VocaTok Team</div>
+                <div class="author-role">Creator of VocaTok</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-1">
+            <div class="testimonial-stars">
+              <span>💬</span>
+            </div>
+            <p class="testimonial-quote">
+              "Download VocaTok and let us know what you think!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">U</div>
+              <div>
+                <div class="author-name">User</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-2">
+            <div class="testimonial-stars">
+              <span>💬 💬</span>
+            </div>
+            <p class="testimonial-quote">
+              "Download VocaTok and let us know what you think!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">U</div>
+              <div>
+                <div class="author-name">User</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-1">
+            <div class="testimonial-stars">
+              <span>💬 💬 💬</span>
+            </div>
+            <p class="testimonial-quote">
+              "Download VocaTok and let us know what you think!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">U</div>
+              <div>
+                <div class="author-name">User</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-2">
+            <div class="testimonial-stars">
+              <span>💬 💬 💬 💬</span>
+            </div>
+            <p class="testimonial-quote">
+              "Download VocaTok and let us know what you think!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">U</div>
+              <div>
+                <div class="author-name">User</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <section class="cta-section">
+          <div class="container">
+            <div class="cta-inner reveal">
+              <div class="cta-content">
+                <div class="cta-label">✦ Start Learning Today</div>
+                <h2 class="cta-title">
+                  Ready to grow your<br /><em>English vocabulary?</em>
+                </h2>
+                <p class="cta-sub">
+                  Swipe through vocabulary cards, review at the right time, and build lasting English vocabulary with VocaTok.
+                </p>
+              </div>
+              <div class="cta-actions">
+                <a href="#" class="btn-cta-primary">
+                  Download
+                  <img src="images/icon/app-store.png" alt="Download on the App Store" style="height: 20px; display: block" />
+                </a>
+                <a href="#" class="btn-cta-ghost">
+                  Get it on
+                  <img src="images/icon/google-play.png" alt="Get it on Google Play" style="height: 20px; display: block" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    
+    
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="./" class="nav-logo">Voca<span>Tok</span> - Learn English</a>
+            <p class="footer-brand-desc">
+              Swipe your way to better vocabulary.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="social-btn" aria-label="Twitter / X">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+    </svg></a><a href="#" class="social-btn" aria-label="YouTube">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+    </svg></a><a href="https://www.tiktok.com/@voca_tok" class="social-btn" aria-label="TikTok">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+    </svg></a>
+            </div>
+          </div>
+          
+          <div>
+            <div class="footer-col-label">Product</div>
+            <div class="footer-links">
+              <a href="#screens">App</a><a href="#features">Features</a><a href="#pricing">Subscription</a><a href="#testimonials">Reviews</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-col-label">Support</div>
+            <div class="footer-links">
+              <a href="about/">About</a><a href="privacy-policy/">Privacy Policy</a><a href="terms-of-use/">Terms of Use</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-copy">© 2026 VocaTok</div>
+        </div>
+      </div>
+    </footer>
+  
+    <script src="css/clearwave.js"></script>
+  </body>
+</html>
