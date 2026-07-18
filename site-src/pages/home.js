@@ -1,3 +1,5 @@
+import { site } from "../data/site.js";
+
 const screens = [
   "screen-01.png",
   "screen-02.png",
@@ -155,7 +157,7 @@ export default {
                   Learn English vocabulary through a swipeable feed, spaced repetition reviews, real dictionary definitions, and natural pronunciation. Build lasting vocabulary with a learning experience designed for daily practice.
                 </p>
                 <div class="hero-actions reveal reveal-delay-3">
-                  <a href="#" class="btn-primary-lg">
+                  <a href="${site.downloadLinks.appStore}" class="btn-primary-lg">
                     Download
                     <img
                       src="${context.asset("images/icon/app-store.png")}"
@@ -462,7 +464,7 @@ export default {
                 </p>
               </div>
               <div class="cta-actions">
-                <a href="#" class="btn-cta-primary">
+                <a href="${site.downloadLinks.appStore}" class="btn-cta-primary">
                   Download
                   <img src="${context.asset("images/icon/app-store.png")}" alt="Download on the App Store" style="height: 20px; display: block" />
                 </a>

@@ -21,7 +21,7 @@ export const site = {
     },
   ],
   downloadLinks: {
-    appStore: '#',
+    appStore: 'https://apps.apple.com/app/id6763500888',
     googlePlay: '#',
   },
   desktopNavItems: [
